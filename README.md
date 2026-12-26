@@ -2,6 +2,8 @@
 
 ## Project Overview
 A company network designed and implemented using Cisco Packet Tracer to demonstrate network segmentation, automated IP addressing, inter-VLAN routing, and access control.
+## Network Topology
+![Network Topology](Network-Topology.png)
 
 ## Network Infrastructure
 - Cisco 2911 Router
